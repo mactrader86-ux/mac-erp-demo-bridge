@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site content (contact details, solutions list, filter categories) lives in `src/lib/site.ts`; sections in `src/components/site/` read from it. Why: one place to update business facts.
+- The demo form submits through a server function that stores the row in `demo_requests` (server-only writes, no visitor access) and then emails the owner with `notifyOwner`. Why: every lead is kept even if email fails.
+- Single dark theme: brand tokens and effects (`glass`, `gradient-border`, `btn-brand`, `reveal`) are defined in `src/styles.css`; components use tokens, not raw colors.

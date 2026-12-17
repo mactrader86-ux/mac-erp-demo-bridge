@@ -1,0 +1,157 @@
+import {
+  Bot,
+  Code2,
+  GraduationCap,
+  IdCard,
+  Landmark,
+  MapPin,
+  MessageSquareText,
+  School,
+  type LucideIcon,
+} from "lucide-react";
+
+export const SITE = {
+  name: "Mac ERP Technologies",
+  domain: "www.macerptechnologies.com",
+  url: "https://www.macerptechnologies.com",
+  location: "Meerut, Uttar Pradesh, India",
+  email: "macerptechnologies@gmail.com",
+  phoneDisplay: "+91 91197 06848",
+  phoneHref: "tel:+919119706848",
+  whatsappNumber: "919119706848",
+} as const;
+
+export function whatsappUrl(text: string): string {
+  return `https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(text)}`;
+}
+
+export const CATEGORIES = [
+  { id: "all", label: "All" },
+  { id: "education", label: "Education ERP" },
+  { id: "ai", label: "AI & Messaging" },
+  { id: "iot", label: "Hardware & IoT" },
+  { id: "custom", label: "Custom Software" },
+] as const;
+
+export type CategoryId = (typeof CATEGORIES)[number]["id"];
+
+export type Solution = {
+  title: string;
+  short: string;
+  category: Exclude<CategoryId, "all">;
+  icon: LucideIcon;
+  description: string;
+  features: string[];
+};
+
+export const SOLUTIONS: Solution[] = [
+  {
+    title: "School Management Software (School ERP)",
+    short: "School ERP",
+    category: "education",
+    icon: School,
+    description: "End-to-end automation for every department of your school.",
+    features: [
+      "Student admissions",
+      "Fee management & online payments",
+      "Automated report cards & marksheets",
+      "Library and hostel management",
+      "Parent-teacher mobile app",
+    ],
+  },
+  {
+    title: "College ERP System",
+    short: "College ERP",
+    category: "education",
+    icon: GraduationCap,
+    description: "Streamlined campus operations from enrolment to placement.",
+    features: [
+      "Semester & credit management",
+      "Examination & grading portals",
+      "Placement cell tracking",
+      "Faculty payroll",
+      "NAAC/NBA compliance reporting",
+    ],
+  },
+  {
+    title: "University ERP Solution",
+    short: "University ERP",
+    category: "education",
+    icon: Landmark,
+    description: "Enterprise-grade multi-campus management on one platform.",
+    features: [
+      "Affiliated college portal",
+      "Online entrance exams",
+      "Degree & transcript automation",
+      "Research grant tracking",
+      "Centralized analytics",
+    ],
+  },
+  {
+    title: "Bulk SMS & Messaging Gateway",
+    short: "Bulk SMS & WhatsApp",
+    category: "ai",
+    icon: MessageSquareText,
+    description: "High-speed, DLT-compliant messaging with WhatsApp Business API.",
+    features: [
+      "Transactional, promotional & OTP SMS APIs",
+      "DLT-compliant delivery",
+      "Automated WhatsApp notifications",
+      "Fee, attendance & alert messages",
+    ],
+  },
+  {
+    title: "AI Automation & Smart Workflows",
+    short: "AI Automation",
+    category: "ai",
+    icon: Bot,
+    description: "Zero-touch workflows powered by n8n and custom AI integrations.",
+    features: [
+      "Intelligent inquiry chatbots",
+      "Lead qualification via WhatsApp & web",
+      "AI voice agents",
+      "n8n workflow automation",
+    ],
+  },
+  {
+    title: "Custom Software Design & Development",
+    short: "Custom Software",
+    category: "custom",
+    icon: Code2,
+    description: "Software engineered around your unique business workflows.",
+    features: [
+      "Tailored web portals",
+      "Desktop applications",
+      "Cross-platform Android & iOS apps",
+      "Built for enterprise scaling",
+    ],
+  },
+  {
+    title: "RFID Card Attendance System",
+    short: "RFID Attendance",
+    category: "iot",
+    icon: IdCard,
+    description: "Contactless, real-time attendance for students and staff.",
+    features: [
+      "Smart RFID cards",
+      "Biometric readers",
+      "Real-time attendance tracking",
+      "Instant SMS/WhatsApp arrival & departure alerts",
+    ],
+  },
+  {
+    title: "GPS Tracking System",
+    short: "GPS Tracking",
+    category: "iot",
+    icon: MapPin,
+    description: "Live school bus and fleet tracking on web and mobile.",
+    features: [
+      "Geofencing alerts",
+      "Route optimization",
+      "Overspeed notifications",
+      "Real-time ETA for parents & admins",
+    ],
+  },
+];
+
+export const SERVICE_NAMES = SOLUTIONS.map((s) => s.title);

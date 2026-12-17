@@ -1,23 +1,48 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { DemoForm } from "@/components/site/DemoForm";
+import { Footer } from "@/components/site/Footer";
+import { Hero } from "@/components/site/Hero";
+import { Navbar } from "@/components/site/Navbar";
+import { Process } from "@/components/site/Process";
+import { Solutions } from "@/components/site/Solutions";
+import { Stats } from "@/components/site/Stats";
+import { TechStack } from "@/components/site/TechStack";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const TITLE = "Mac ERP Technologies — School ERP, AI Automation & IoT Solutions";
+const DESCRIPTION =
+  "School, College & University ERP, Bulk SMS, AI workflows, RFID attendance and GPS tracking for institutions and enterprises. Book a free demo.";
+
 export const Route = createFileRoute("/")({
+  validateSearch: (search): { cat?: string } => {
+    const cat = search["cat"];
+    return typeof cat === "string" && cat ? { cat } : {};
+  },
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESCRIPTION },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESCRIPTION },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen overflow-x-clip">
+      <Navbar />
+      <main>
+        <Hero />
+        <Solutions />
+        <Stats />
+        <TechStack />
+        <Process />
+        <DemoForm />
+      </main>
+      <Footer />
     </div>
   );
 }
