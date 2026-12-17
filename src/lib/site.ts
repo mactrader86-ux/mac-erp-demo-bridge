@@ -208,6 +208,7 @@ export type Testimonial = {
   quote: string;
   name: string;
   role: string;
+  organization: string;
   photo?: string;
 };
 
@@ -215,8 +216,9 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     quote:
       "Mac Erp Technologies and I have been working together for half of a decade and got what I expect. It is great pleasure to say that the love the design and intuitive navigation, arrangement, and organization of my website. It is unique and exactly what I dreamt to have. In simple words, Mac Erp Technologies has done a spectacular job on my previous website within a short span and with its digital marketing, I am shining on the top pages of the search engine. In brief, it has a comprehensive understanding and passion to his work, loves what he does and it is a promise that if you will revamp your site to it, you will get a masterpiece for sure.",
-    name: "Valued Client",
-    role: "Website Development & Digital Marketing",
+    name: "Dr. S.V. Sharma",
+    role: "Chairman",
+    organization: "Vidya Bal Bhawan Sr. Sec. School, Mayur Vihar, Delhi",
     photo: clientTestimonialPhoto.url,
   },
 ];

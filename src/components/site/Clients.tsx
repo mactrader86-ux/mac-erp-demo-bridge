@@ -32,7 +32,9 @@ export function Clients() {
                     </blockquote>
                     <figcaption className="mt-6 border-t pt-4">
                       <span className="block text-sm font-semibold">{t.name}</span>
-                      <span className="block text-xs text-muted-foreground">{t.role}</span>
+                      <span className="block text-xs text-muted-foreground">
+                        {t.role}, {t.organization}
+                      </span>
                     </figcaption>
                   </div>
                 </div>
