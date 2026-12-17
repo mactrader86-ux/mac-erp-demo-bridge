@@ -361,7 +361,7 @@ export const SCHOOL_CLIENTS: SchoolClient[] = [
   { name: "Vidya Deep Global School", logo: schoolLogo40.url, area: "Mawana" },
   { name: "Delhi Public School", logo: schoolLogo42.url, area: "Bagpat" },
   { name: "Gurukul International School", logo: schoolLogo45.url, area: "Bagpat" },
-  { name: "Snow White Public School", logo: schoolLogo50.url },
-  { name: "St. Francis", logo: schoolLogo51.url },
-  { name: "Vidyasagar School", logo: schoolLogo54.url },
+  { name: "Snow White Public School", logo: schoolLogo50.url, area: "Roorkee" },
+  { name: "St. Francis", logo: schoolLogo51.url, area: "Roorkee" },
+  { name: "Vidyasagar School", logo: schoolLogo54.url, area: "Roorkee" },
 ];

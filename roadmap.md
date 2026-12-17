@@ -9,3 +9,4 @@
 - [x] Confirm RK, Samar, SD Girls, Shaheed, St. James School and Star Al-Falah Public School areas: Meerut.
 - [x] Confirm Vidya Deep Global School area: Mawana.
 - [x] Confirm Delhi Public School (second logo) and Gurukul International School areas: Bagpat.
+- [x] Confirm Snow White Public School, St. Francis and Vidyasagar School areas: Roorkee.
