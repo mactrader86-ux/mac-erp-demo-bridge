@@ -2,3 +2,6 @@
 
 - [x] Chat assistant on the site (one conversation, starts fresh each visit)
 - [x] Internship program for students — section + service card + filter + form option
+- [x] Confirm client areas: Dadhichi — Meerut; JP — Meerut; KGPS — Hapur; LAM — Meerut; Modern Public School — Meerut; Mont High — Meerut.
+- [x] Confirm New St. Mary’s area: Meerut.
+- [x] Confirm NS Public School area: Bagpat.
