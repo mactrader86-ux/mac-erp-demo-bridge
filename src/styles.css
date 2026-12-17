@@ -72,7 +72,7 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --color-teal-deep: var(--teal-deep);
   --color-surface: var(--surface);
-  --font-display: "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -144,7 +144,7 @@
   h2,
   h3 {
     font-family: var(--font-display);
-    letter-spacing: 0.01em;
+    letter-spacing: -0.015em;
   }
 }
 
