@@ -17,6 +17,62 @@ import clientVarunYadavPhoto from "@/assets/client-varun-yadav.jpg.asset.json";
 import clientAbrahamPhoto from "@/assets/client-abraham.jpg.asset.json";
 import clientMissDeanPhoto from "@/assets/client-miss-dean.jpg.asset.json";
 
+import schoolLogo0 from "@/assets/school-all-saint-jpg.asset.json";
+import schoolLogo1 from "@/assets/school-army-jpg.asset.json";
+import schoolLogo2 from "@/assets/school-army-png.asset.json";
+import schoolLogo3 from "@/assets/school-ashoka-jpg.asset.json";
+import schoolLogo4 from "@/assets/school-bds-jpg.asset.json";
+import schoolLogo5 from "@/assets/school-dadhichi-png.asset.json";
+import schoolLogo6 from "@/assets/school-ghaziabad-jpg.asset.json";
+import schoolLogo7 from "@/assets/school-goodday-png.asset.json";
+import schoolLogo8 from "@/assets/school-hines-jpg.asset.json";
+import schoolLogo9 from "@/assets/school-jp-jpg.asset.json";
+import schoolLogo10 from "@/assets/school-kgps-jpg.asset.json";
+import schoolLogo11 from "@/assets/school-kps-jpg.asset.json";
+import schoolLogo12 from "@/assets/school-krishna-jpg.asset.json";
+import schoolLogo13 from "@/assets/school-lam-jpg.asset.json";
+import schoolLogo14 from "@/assets/school-mahaveer-jpg.asset.json";
+import schoolLogo15 from "@/assets/school-meerut-city-jpg.asset.json";
+import schoolLogo16 from "@/assets/school-my-public-jpg.asset.json";
+import schoolLogo17 from "@/assets/school-modern-png.asset.json";
+import schoolLogo18 from "@/assets/school-monthigh-jpg.asset.json";
+import schoolLogo19 from "@/assets/school-newst-marry-jpg.asset.json";
+import schoolLogo20 from "@/assets/school-nkbr-jpg.asset.json";
+import schoolLogo21 from "@/assets/school-nsps-jpg.asset.json";
+import schoolLogo22 from "@/assets/school-oxford-png.asset.json";
+import schoolLogo23 from "@/assets/school-rab-jpg.asset.json";
+import schoolLogo24 from "@/assets/school-rd-jpg.asset.json";
+import schoolLogo25 from "@/assets/school-rk-jpg.asset.json";
+import schoolLogo26 from "@/assets/school-rudra-jpg.asset.json";
+import schoolLogo27 from "@/assets/school-rishabh-png.asset.json";
+import schoolLogo28 from "@/assets/school-samar-png.asset.json";
+import schoolLogo29 from "@/assets/school-sdgirls-png.asset.json";
+import schoolLogo30 from "@/assets/school-sk-jpg.asset.json";
+import schoolLogo31 from "@/assets/school-stthomas-jpg.asset.json";
+import schoolLogo32 from "@/assets/school-shaheed-jpg.asset.json";
+import schoolLogo33 from "@/assets/school-sharpen-jpg.asset.json";
+import schoolLogo34 from "@/assets/school-st-james-jpg.asset.json";
+import schoolLogo35 from "@/assets/school-star-jpg.asset.json";
+import schoolLogo36 from "@/assets/school-vanasthali-jpg.asset.json";
+import schoolLogo37 from "@/assets/school-vidhan-jpg.asset.json";
+import schoolLogo38 from "@/assets/school-vidyabal-png.asset.json";
+import schoolLogo39 from "@/assets/school-vidyamayur-jpg.asset.json";
+import schoolLogo40 from "@/assets/school-vidyadeep-jpg.asset.json";
+import schoolLogo41 from "@/assets/school-doon-png.asset.json";
+import schoolLogo42 from "@/assets/school-dps-jpg.asset.json";
+import schoolLogo43 from "@/assets/school-dps-png.asset.json";
+import schoolLogo44 from "@/assets/school-dron-jpg.asset.json";
+import schoolLogo45 from "@/assets/school-gurukul-jpg.asset.json";
+import schoolLogo46 from "@/assets/school-haritage-jpg.asset.json";
+import schoolLogo47 from "@/assets/school-jph-school-jpeg.asset.json";
+import schoolLogo48 from "@/assets/school-lakshaya-jpg.asset.json";
+import schoolLogo49 from "@/assets/school-rogets-jpg.asset.json";
+import schoolLogo50 from "@/assets/school-snow-jpg.asset.json";
+import schoolLogo51 from "@/assets/school-stfrancis-jpg.asset.json";
+import schoolLogo52 from "@/assets/school-stjames-png.asset.json";
+import schoolLogo53 from "@/assets/school-svs-jpg.asset.json";
+import schoolLogo54 from "@/assets/school-vidyasagar-jpg.asset.json";
+
 export const SITE = {
   name: "Mac ERP Technologies",
   domain: "www.macerptechnologies.com",
@@ -248,4 +304,64 @@ export const TESTIMONIALS: Testimonial[] = [
     organization: "St. Thomas English Medium School",
     photo: clientMissDeanPhoto.url,
   },
+];
+
+export type SchoolClient = { name: string; logo: string; area?: string };
+
+export const SCHOOL_CLIENTS: SchoolClient[] = [
+  { name: "All Saint School", logo: schoolLogo0.url },
+  { name: "Army Public School", logo: schoolLogo1.url, area: "Roorkee" },
+  { name: "Army Public School", logo: schoolLogo2.url },
+  { name: "Ashoka Academy", logo: schoolLogo3.url },
+  { name: "BDS International School", logo: schoolLogo4.url },
+  { name: "Dadhichi Public School", logo: schoolLogo5.url },
+  { name: "Ghaziabad Public School", logo: schoolLogo6.url },
+  { name: "Good Day Public School", logo: schoolLogo7.url },
+  { name: "Hines Public School", logo: schoolLogo8.url },
+  { name: "JP Academy", logo: schoolLogo9.url },
+  { name: "KGPS", logo: schoolLogo10.url },
+  { name: "KPS", logo: schoolLogo11.url },
+  { name: "Krishna Public School", logo: schoolLogo12.url },
+  { name: "LAM", logo: schoolLogo13.url },
+  { name: "Mahaveer International School", logo: schoolLogo14.url },
+  { name: "Meerut City Public School", logo: schoolLogo15.url },
+  { name: "My Public School", logo: schoolLogo16.url },
+  { name: "Modern Public School", logo: schoolLogo17.url },
+  { name: "Mont High", logo: schoolLogo18.url },
+  { name: "New St. Mary’s", logo: schoolLogo19.url },
+  { name: "NKBR", logo: schoolLogo20.url },
+  { name: "NS Public School", logo: schoolLogo21.url },
+  { name: "Oxford", logo: schoolLogo22.url },
+  { name: "RAB Inter College", logo: schoolLogo23.url },
+  { name: "R.D. International School", logo: schoolLogo24.url },
+  { name: "RK", logo: schoolLogo25.url },
+  { name: "Rudra International Public School", logo: schoolLogo26.url },
+  { name: "Rishabh", logo: schoolLogo27.url },
+  { name: "Samar", logo: schoolLogo28.url },
+  { name: "SD Girls", logo: schoolLogo29.url },
+  { name: "SK", logo: schoolLogo30.url },
+  { name: "St. Thomas English Medium School", logo: schoolLogo31.url },
+  { name: "Shaheed", logo: schoolLogo32.url },
+  { name: "Sharpen Public School", logo: schoolLogo33.url },
+  { name: "St. James School", logo: schoolLogo34.url },
+  { name: "Star Al-Falah Public School", logo: schoolLogo35.url },
+  { name: "Vanasthali", logo: schoolLogo36.url },
+  { name: "Vidhan Public School", logo: schoolLogo37.url },
+  { name: "Vidya Bal Bhawan Sr. Sec. School", logo: schoolLogo38.url, area: "Mayur Vihar, Delhi" },
+  { name: "Vidya Mayur", logo: schoolLogo39.url },
+  { name: "Vidya Deep Global School", logo: schoolLogo40.url },
+  { name: "The Doon School", logo: schoolLogo41.url },
+  { name: "Delhi Public School", logo: schoolLogo42.url },
+  { name: "Delhi Public School", logo: schoolLogo43.url },
+  { name: "Dron Public School", logo: schoolLogo44.url },
+  { name: "Gurukul International School", logo: schoolLogo45.url },
+  { name: "The Heritage School", logo: schoolLogo46.url },
+  { name: "JPH School", logo: schoolLogo47.url },
+  { name: "Lakshaya Public School", logo: schoolLogo48.url },
+  { name: "Rogets", logo: schoolLogo49.url },
+  { name: "Snow White Public School", logo: schoolLogo50.url },
+  { name: "St. Francis", logo: schoolLogo51.url },
+  { name: "St. James", logo: schoolLogo52.url },
+  { name: "SVS Educational Park", logo: schoolLogo53.url },
+  { name: "Vidyasagar School", logo: schoolLogo54.url },
 ];

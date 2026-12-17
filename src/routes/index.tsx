@@ -9,6 +9,7 @@ import { Navbar } from "@/components/site/Navbar";
 import { Process } from "@/components/site/Process";
 import { Solutions } from "@/components/site/Solutions";
 import { Stats } from "@/components/site/Stats";
+import { SchoolClients } from "@/components/site/SchoolClients";
 import { TechStack } from "@/components/site/TechStack";
 
 const TITLE = "Mac ERP Technologies — School ERP, AI Automation & IoT Solutions";
@@ -41,6 +42,7 @@ function Index() {
         <Hero />
         <Solutions />
         <Stats />
+        <SchoolClients />
         <Clients />
         <TechStack />
         <Process />
