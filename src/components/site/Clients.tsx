@@ -42,7 +42,7 @@ export function Clients() {
                 <figcaption className="mt-6 border-t pt-4">
                   <span className="block text-sm font-semibold">{t.name}</span>
                   <span className="block text-xs text-muted-foreground">
-                    {t.role}, {t.organization}
+                    {t.role ? `${t.role}, ` : ""}{t.organization}
                   </span>
                 </figcaption>
               </figure>

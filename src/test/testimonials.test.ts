@@ -10,7 +10,7 @@ describe("client feedback", () => {
     for (const t of TESTIMONIALS) {
       expect(t.quote.length).toBeGreaterThan(40);
       expect(t.name.length).toBeGreaterThan(1);
-      expect(t.role.length).toBeGreaterThan(1);
+      if (t.role !== undefined) expect(t.role.length).toBeGreaterThan(1);
       expect(t.organization.length).toBeGreaterThan(1);
     }
   });
