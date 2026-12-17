@@ -244,6 +244,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       "I would and have already recommended Mac Erp Technologies to other businesses seeking to have the best web designing and the software development company. It is glad to say that Mac Erp Technologies went above and beyond in assisting me while creating my website to the fullest. It always behaved patiently when I told some amendments to do. In brief, as of now, it has helped me a lot in terms of designing and digital marketing and the website I am running is fabulous and of course meaningful. Hence, it is recommended to hire the services of Mac Erp Technologies if you expect perfect and worthwhile website for your business.",
     name: "Miss Dean",
+    role: "Principal",
     organization: "St. Thomas English Medium School",
     photo: clientMissDeanPhoto.url,
   },
