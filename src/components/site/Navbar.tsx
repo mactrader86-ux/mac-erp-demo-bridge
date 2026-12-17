@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
-import wordmarkAsset from "@/assets/mac-erp-wordmark.png.asset.json";
 import monogramAsset from "@/assets/mac-erp-monogram.jpg.asset.json";
 
 export function Logo({ className = "h-11", lazy = false }: { className?: string; lazy?: boolean }) {
@@ -15,14 +14,10 @@ export function Logo({ className = "h-11", lazy = false }: { className?: string;
         loading={lazy ? "lazy" : "eager"}
         className={`${className} w-auto rounded-sm`}
       />
-      <img
-        src={wordmarkAsset.url}
-        alt="Mac ERP Technologies"
-        width={433}
-        height={62}
-        loading={lazy ? "lazy" : "eager"}
-        className="h-auto w-40 sm:w-44"
-      />
+      <span className="flex flex-col font-sans leading-tight" aria-label="Mac ERP Technologies">
+        <span className="text-lg font-bold text-primary">MAC <span className="text-accent">ERP</span></span>
+        <span className="text-xs font-semibold tracking-wider text-primary">TECHNOLOGIES</span>
+      </span>
     </span>
   );
 }
