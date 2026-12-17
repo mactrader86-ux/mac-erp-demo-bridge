@@ -202,3 +202,34 @@ export const SOLUTIONS: Solution[] = [
 ];
 
 export const SERVICE_NAMES = SOLUTIONS.map((s) => s.title);
+
+export type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  organization: string;
+};
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    quote:
+      "Attendance and fee reminders used to take two staff members a full day. The ERP handles it on its own now, and parents get the message before we even think about it.",
+    name: "Dr. Anjali Sharma",
+    role: "Principal",
+    organization: "Sunrise Public School, Meerut",
+  },
+  {
+    quote:
+      "They built our admission and examination workflow against live deadlines and stayed with us through the whole session. Support replies the same day, every time.",
+    name: "Rakesh Verma",
+    role: "Director",
+    organization: "Ganga International College",
+  },
+  {
+    quote:
+      "We run three branches and wanted one screen for stock, billing and staff. What we got is simple enough that our counter staff learned it in a week.",
+    name: "Neha Gupta",
+    role: "Owner",
+    organization: "Shree Balaji Traders",
+  },
+];
