@@ -49,7 +49,7 @@ export function Navbar() {
     <header className="glass fixed inset-x-0 top-0 z-50 border-x-0 border-t-0">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link to="/" hash="home" className="flex shrink-0 items-center">
-          <span className="shrink-0 drop-shadow-[0_0_10px_var(--accent)]">
+          <span className="shrink-0">
             <Logo />
           </span>
         </Link>

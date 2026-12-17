@@ -76,50 +76,51 @@
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Single dark theme. Brand: #0b0f19 / #111827 slate, #6cb60d green, #1abc9c teal, #075e54 deep teal. */
+/* Single light theme: brand green (#6cb60d) and teal (#1abc9c), deepened for contrast on white. */
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   --radius: 0.875rem;
-  --background: oklch(0.17 0.025 265);
-  --surface: oklch(0.21 0.034 264.7);
-  --foreground: oklch(0.97 0.005 250);
-  --card: oklch(0.21 0.034 264.7);
-  --card-foreground: oklch(0.97 0.005 250);
-  --popover: oklch(0.21 0.034 264.7);
-  --popover-foreground: oklch(0.97 0.005 250);
-  --primary: oklch(0.7 0.2 133);
-  --primary-foreground: oklch(0.17 0.025 265);
-  --secondary: oklch(0.27 0.035 262);
-  --secondary-foreground: oklch(0.97 0.005 250);
-  --muted: oklch(0.25 0.03 262);
-  --muted-foreground: oklch(0.74 0.03 257);
-  --accent: oklch(0.71 0.13 175);
-  --accent-foreground: oklch(0.17 0.025 265);
+  --background: oklch(0.99 0.003 160);
+  --surface: oklch(0.965 0.012 165);
+  --foreground: oklch(0.22 0.035 265);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.035 265);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.035 265);
+  --primary: oklch(0.53 0.16 136);
+  --primary-foreground: oklch(0.99 0.003 250);
+  --secondary: oklch(0.94 0.02 165);
+  --secondary-foreground: oklch(0.22 0.035 265);
+  --muted: oklch(0.95 0.012 165);
+  --muted-foreground: oklch(0.46 0.025 220);
+  --accent: oklch(0.55 0.1 178);
+  --accent-foreground: oklch(0.99 0.003 250);
   --teal-deep: oklch(0.43 0.075 180);
-  --destructive: oklch(0.7 0.19 22);
-  --destructive-foreground: oklch(0.98 0.003 248);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.71 0.13 175);
-  --chart-1: oklch(0.7 0.2 133);
-  --chart-2: oklch(0.71 0.13 175);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.99 0.003 250);
+  --border: oklch(0.3 0.04 200 / 14%);
+  --input: oklch(0.3 0.04 200 / 24%);
+  --ring: oklch(0.55 0.1 178);
+  --chart-1: oklch(0.53 0.16 136);
+  --chart-2: oklch(0.55 0.1 178);
   --chart-3: oklch(0.43 0.075 180);
-  --chart-4: oklch(0.83 0.19 84);
-  --chart-5: oklch(0.65 0.25 16);
-  --sidebar: oklch(0.21 0.034 264.7);
-  --sidebar-foreground: oklch(0.97 0.005 250);
-  --sidebar-primary: oklch(0.7 0.2 133);
-  --sidebar-primary-foreground: oklch(0.17 0.025 265);
-  --sidebar-accent: oklch(0.27 0.035 262);
-  --sidebar-accent-foreground: oklch(0.97 0.005 250);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.71 0.13 175);
+  --chart-4: oklch(0.75 0.16 84);
+  --chart-5: oklch(0.6 0.22 16);
+  --sidebar: oklch(0.965 0.012 165);
+  --sidebar-foreground: oklch(0.22 0.035 265);
+  --sidebar-primary: oklch(0.53 0.16 136);
+  --sidebar-primary-foreground: oklch(0.99 0.003 250);
+  --sidebar-accent: oklch(0.94 0.02 165);
+  --sidebar-accent-foreground: oklch(0.22 0.035 265);
+  --sidebar-border: oklch(0.3 0.04 200 / 14%);
+  --sidebar-ring: oklch(0.55 0.1 178);
 
   --gradient-brand: linear-gradient(135deg, var(--primary), var(--accent));
-  --glass-bg: color-mix(in oklab, var(--surface) 62%, transparent);
-  --glass-border: oklch(1 0 0 / 9%);
-  --shadow-glow: 0 0 36px -8px color-mix(in oklab, var(--accent) 55%, transparent);
-  --shadow-card: 0 20px 50px -24px oklch(0 0 0 / 70%);
+  --glass-bg: color-mix(in oklab, var(--card) 72%, transparent);
+  --glass-border: oklch(0.3 0.04 200 / 12%);
+  --grid-line: oklch(0.3 0.04 200 / 5%);
+  --shadow-glow: 0 0 32px -10px color-mix(in oklab, var(--accent) 60%, transparent);
+  --shadow-card: 0 20px 44px -26px oklch(0.3 0.04 200 / 38%);
 }
 
 @layer base {
@@ -249,8 +250,8 @@
   background-image:
     radial-gradient(60rem 30rem at 85% -10%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 70%),
     radial-gradient(40rem 26rem at 0% 10%, color-mix(in oklab, var(--primary) 16%, transparent), transparent 70%),
-    linear-gradient(oklch(1 0 0 / 3.5%) 1px, transparent 1px),
-    linear-gradient(90deg, oklch(1 0 0 / 3.5%) 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size:
     auto,
     auto,
