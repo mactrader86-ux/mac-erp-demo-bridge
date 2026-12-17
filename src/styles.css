@@ -72,7 +72,7 @@
   --color-sidebar-ring: var(--sidebar-ring);
   --color-teal-deep: var(--teal-deep);
   --color-surface: var(--surface);
-  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -138,13 +138,14 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
+    font-variant-numeric: lining-nums;
   }
 
   h1,
   h2,
   h3 {
     font-family: var(--font-display);
-    letter-spacing: -0.015em;
+    letter-spacing: -0.005em;
   }
 }
 
