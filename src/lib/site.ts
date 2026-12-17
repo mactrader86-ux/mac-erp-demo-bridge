@@ -12,6 +12,7 @@ import {
   School,
   type LucideIcon,
 } from "lucide-react";
+import clientTestimonialPhoto from "@/assets/client-testimonial.jpg.asset.json";
 
 export const SITE = {
   name: "Mac ERP Technologies",
@@ -207,29 +208,15 @@ export type Testimonial = {
   quote: string;
   name: string;
   role: string;
-  organization: string;
+  photo?: string;
 };
 
 export const TESTIMONIALS: Testimonial[] = [
   {
     quote:
-      "Attendance and fee reminders used to take two staff members a full day. The ERP handles it on its own now, and parents get the message before we even think about it.",
-    name: "Dr. Anjali Sharma",
-    role: "Principal",
-    organization: "Sunrise Public School, Meerut",
-  },
-  {
-    quote:
-      "They built our admission and examination workflow against live deadlines and stayed with us through the whole session. Support replies the same day, every time.",
-    name: "Rakesh Verma",
-    role: "Director",
-    organization: "Ganga International College",
-  },
-  {
-    quote:
-      "We run three branches and wanted one screen for stock, billing and staff. What we got is simple enough that our counter staff learned it in a week.",
-    name: "Neha Gupta",
-    role: "Owner",
-    organization: "Shree Balaji Traders",
+      "Mac Erp Technologies and I have been working together for half of a decade and got what I expect. It is great pleasure to say that the love the design and intuitive navigation, arrangement, and organization of my website. It is unique and exactly what I dreamt to have. In simple words, Mac Erp Technologies has done a spectacular job on my previous website within a short span and with its digital marketing, I am shining on the top pages of the search engine. In brief, it has a comprehensive understanding and passion to his work, loves what he does and it is a promise that if you will revamp your site to it, you will get a masterpiece for sure.",
+    name: "Valued Client",
+    role: "Website Development & Digital Marketing",
+    photo: clientTestimonialPhoto.url,
   },
 ];
