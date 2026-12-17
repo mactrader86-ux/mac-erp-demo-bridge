@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Globe, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { SITE, SOLUTIONS, whatsappUrl } from "@/lib/site";
-import { LogoMark } from "./Navbar";
+import { Logo } from "./Navbar";
 
 export function Footer() {
   return (
@@ -9,8 +9,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2.5">
-            <LogoMark />
-            <span className="font-display font-bold">{SITE.name}</span>
+            <Logo className="h-16" />
           </div>
           <p className="mt-4 max-w-xs text-sm text-muted-foreground">
             Software development and IT automation for institutions and enterprises.

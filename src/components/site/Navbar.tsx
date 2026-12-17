@@ -1,32 +1,17 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+import logoAsset from "@/assets/mac-erp-logo.png.asset.json";
 
-export function LogoMark({ className = "h-9 w-9" }: { className?: string }) {
+export function Logo({ className = "h-11" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
-      <defs>
-        <linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="var(--primary)" />
-          <stop offset="1" stopColor="var(--accent)" />
-        </linearGradient>
-      </defs>
-      <path
-        d="M32 6 54 19v26L32 58 10 45V19Z"
-        fill="none"
-        stroke="url(#logo-g)"
-        strokeWidth="4"
-        strokeLinejoin="round"
-      />
-      <path
-        d="M22 41V25l10 9 10-9v16"
-        fill="none"
-        stroke="url(#logo-g)"
-        strokeWidth="4"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <img
+      src={logoAsset.url}
+      alt="Mac ERP Technologies"
+      width={610}
+      height={383}
+      className={`${className} w-auto rounded-lg`}
+    />
   );
 }
 
@@ -63,12 +48,9 @@ export function Navbar() {
   return (
     <header className="glass fixed inset-x-0 top-0 z-50 border-x-0 border-t-0">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
-        <Link to="/" hash="home" className="flex min-w-0 items-center gap-2.5">
+        <Link to="/" hash="home" className="flex shrink-0 items-center">
           <span className="shrink-0 drop-shadow-[0_0_10px_var(--accent)]">
-            <LogoMark />
-          </span>
-          <span className="truncate font-display text-sm font-bold tracking-wide sm:text-base">
-            Mac ERP <span className="text-gradient">Technologies</span>
+            <Logo />
           </span>
         </Link>
         <nav className="hidden items-center lg:flex" aria-label="Main">
