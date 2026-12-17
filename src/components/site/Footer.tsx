@@ -64,7 +64,7 @@ export function Footer() {
           <h3 className="text-sm font-semibold">Contact</h3>
           <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
             <li className="flex gap-2">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" /> {SITE.location}
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" /> {SITE.address}
             </li>
             <li className="flex gap-2">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-accent" />

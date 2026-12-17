@@ -18,6 +18,7 @@ export const SITE = {
   domain: "www.macerptechnologies.com",
   url: "https://www.macerptechnologies.com",
   location: "Meerut, Uttar Pradesh, India",
+  address: "F-149, First Floor, Ganga Plaza, Begum Bridge, Meerut, Uttar Pradesh, India",
   email: "macerptechnologies@gmail.com",
   phoneDisplay: "+91 91197 06848",
   phoneHref: "tel:+919119706848",
