@@ -9,7 +9,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.3fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2.5">
-            <Logo className="h-16" />
+            <Logo className="h-16" lazy />
           </div>
           <p className="mt-4 max-w-xs text-sm text-muted-foreground">
             Software development and IT automation for institutions and enterprises.
