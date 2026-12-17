@@ -28,6 +28,7 @@ export function Clients() {
                       alt={t.name}
                       width={112}
                       height={112}
+                      loading="lazy"
                       className="h-28 w-28 rounded-2xl object-cover"
                     />
                   ) : null}

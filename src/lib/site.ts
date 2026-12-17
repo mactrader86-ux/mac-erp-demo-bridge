@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import clientTestimonialPhoto from "@/assets/client-testimonial.jpg.asset.json";
 import clientVarunYadavPhoto from "@/assets/client-varun-yadav.jpg.asset.json";
+import clientAbrahamPhoto from "@/assets/client-abraham.jpg.asset.json";
 
 export const SITE = {
   name: "Mac ERP Technologies",
@@ -229,5 +230,13 @@ export const TESTIMONIALS: Testimonial[] = [
     role: "Chairman",
     organization: "Ghaziabad Public School",
     photo: clientVarunYadavPhoto.url,
+  },
+  {
+    quote:
+      "I highly recommended Mac Erp Technologies as it has the veteran, competent, and talented web designers. With their creativity and innovative skills, you can turn your new or existing website beyond your expectations. Mac Erp Technologies took on my point of view as well while designing my website. Moreover, I also opt its SEO and digital marketing services and in brief word, it is wordless. I can’t able to halting me more and would like to share that Mac Erp Technologies is a consummate problem solver. It always figured it out and conveyed on his promise and on my vision as well.  I’ m confident to write down that you will get a great satisfaction once got its services.",
+    name: "Mrs. A. Abraham",
+    role: "Principal",
+    organization: "All Saint School",
+    photo: clientAbrahamPhoto.url,
   },
 ];
