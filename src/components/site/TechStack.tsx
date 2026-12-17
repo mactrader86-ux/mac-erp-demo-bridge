@@ -1,4 +1,4 @@
-import { Database, MonitorSmartphone, Plug, Server, type LucideIcon } from "lucide-react";
+import { Database, MonitorSmartphone, Server, type LucideIcon } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { Reveal, SectionHeading } from "./Reveal";
@@ -44,19 +44,6 @@ const LAYERS: Layer[] = [
       { name: "PostgreSQL", detail: "Core academic and financial records" },
       { name: "MS SQL Server", detail: "Enterprise and legacy system support" },
       { name: "MongoDB", detail: "High-volume GPS, RFID and message logs" },
-    ],
-  },
-  {
-    id: "integrations",
-    label: "Integrations",
-    icon: Plug,
-    summary: "Messaging, AI and automation services connected to your ERP.",
-    items: [
-      { name: "Meta WhatsApp Cloud API", detail: "Official WhatsApp Business messaging" },
-      { name: "DLT-approved Bulk SMS", detail: "Compliant transactional and OTP SMS" },
-      { name: "OpenAI / Gemini AI APIs", detail: "Chatbots, voice agents and smart replies" },
-      { name: "n8n", detail: "Zero-touch workflow automation" },
-      { name: "Firebase Cloud Messaging", detail: "Push notifications to mobile apps" },
     ],
   },
 ];
