@@ -6,3 +6,5 @@
 - [x] Confirm New St. Mary’s area: Meerut.
 - [x] Confirm NS Public School area: Bagpat.
 - [x] Confirm RAB Inter College and R.D. International School areas: Meerut.
+- [x] Confirm RK, Samar, SD Girls, Shaheed, St. James School and Star Al-Falah Public School areas: Meerut.
+- [x] Confirm Vidya Deep Global School area: Mawana.
