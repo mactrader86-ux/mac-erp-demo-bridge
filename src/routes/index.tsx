@@ -3,6 +3,7 @@ import { ChatWidget } from "@/components/site/ChatWidget";
 import { DemoForm } from "@/components/site/DemoForm";
 import { Footer } from "@/components/site/Footer";
 import { Hero } from "@/components/site/Hero";
+import { Internships } from "@/components/site/Internships";
 import { Navbar } from "@/components/site/Navbar";
 import { Process } from "@/components/site/Process";
 import { Solutions } from "@/components/site/Solutions";
@@ -41,6 +42,7 @@ function Index() {
         <Stats />
         <TechStack />
         <Process />
+        <Internships />
         <DemoForm />
       </main>
       <Footer />

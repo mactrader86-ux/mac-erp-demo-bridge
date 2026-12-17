@@ -1,5 +1,6 @@
 import {
   Bot,
+  BookOpenCheck,
   Code2,
   GraduationCap,
   IdCard,
@@ -34,6 +35,7 @@ export const CATEGORIES = [
   { id: "iot", label: "Hardware & IoT" },
   { id: "custom", label: "Custom Software" },
   { id: "web", label: "Web & Marketing" },
+  { id: "internship", label: "Internships" },
 ] as const;
 
 export type CategoryId = (typeof CATEGORIES)[number]["id"];
@@ -181,6 +183,19 @@ export const SOLUTIONS: Solution[] = [
       "Google & Meta ad campaigns",
       "Content & branding",
       "Performance reports",
+    ],
+  },
+  {
+    title: "Internship Program for Students",
+    short: "Student Internships",
+    category: "internship",
+    icon: BookOpenCheck,
+    description: "Hands-on training on live projects for students who want real work experience.",
+    features: [
+      "Live ERP, AI and IoT projects",
+      "One-to-one developer mentorship",
+      "On-site in Meerut or remote",
+      "Experience certificate on completion",
     ],
   },
 ];

@@ -13,10 +13,11 @@ const valid = {
 };
 
 describe("demo request", () => {
-  it("offers all 10 solutions, including the web and marketing services", () => {
-    expect(SERVICE_NAMES).toHaveLength(10);
+  it("offers all 11 solutions, including web, marketing and internships", () => {
+    expect(SERVICE_NAMES).toHaveLength(11);
     expect(SERVICE_NAMES).toContain("Website Development & Design");
     expect(SERVICE_NAMES).toContain("Digital Marketing");
+    expect(SERVICE_NAMES).toContain("Internship Program for Students");
   });
   it("accepts a complete request", () => {
     expect(demoRequestSchema.safeParse(valid).success).toBe(true);
