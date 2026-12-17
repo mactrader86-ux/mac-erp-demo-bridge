@@ -25,9 +25,9 @@ export function Footer() {
           </a>
         </div>
         <div>
-          <h3 className="text-sm font-semibold">ERP &amp; Software</h3>
+          <h3 className="text-sm font-semibold">Software &amp; Web</h3>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-            {SOLUTIONS.filter((s) => s.category === "education" || s.category === "custom").map(
+            {SOLUTIONS.filter((s) => !["ai", "iot"].includes(s.category)).map(
               (s) => (
                 <li key={s.title}>
                   <Link

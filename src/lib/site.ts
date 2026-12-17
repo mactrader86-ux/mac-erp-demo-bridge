@@ -5,7 +5,9 @@ import {
   IdCard,
   Landmark,
   MapPin,
+  Megaphone,
   MessageSquareText,
+  MonitorSmartphone,
   School,
   type LucideIcon,
 } from "lucide-react";
@@ -31,6 +33,7 @@ export const CATEGORIES = [
   { id: "ai", label: "AI & Messaging" },
   { id: "iot", label: "Hardware & IoT" },
   { id: "custom", label: "Custom Software" },
+  { id: "web", label: "Web & Marketing" },
 ] as const;
 
 export type CategoryId = (typeof CATEGORIES)[number]["id"];
@@ -150,6 +153,34 @@ export const SOLUTIONS: Solution[] = [
       "Route optimization",
       "Overspeed notifications",
       "Real-time ETA for parents & admins",
+    ],
+  },
+  {
+    title: "Website Development & Design",
+    short: "Website Development",
+    category: "web",
+    icon: MonitorSmartphone,
+    description: "Modern, fast websites designed to represent your brand.",
+    features: [
+      "Custom UI/UX design",
+      "Mobile-responsive layouts",
+      "Business & institution websites",
+      "E-commerce stores",
+      "Maintenance & updates",
+    ],
+  },
+  {
+    title: "Digital Marketing",
+    short: "Digital Marketing",
+    category: "web",
+    icon: Megaphone,
+    description: "Grow your reach and enquiries across search and social.",
+    features: [
+      "Search engine optimization (SEO)",
+      "Social media marketing",
+      "Google & Meta ad campaigns",
+      "Content & branding",
+      "Performance reports",
     ],
   },
 ];
