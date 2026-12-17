@@ -5,3 +5,4 @@
 - [x] Confirm client areas: Dadhichi — Meerut; JP — Meerut; KGPS — Hapur; LAM — Meerut; Modern Public School — Meerut; Mont High — Meerut.
 - [x] Confirm New St. Mary’s area: Meerut.
 - [x] Confirm NS Public School area: Bagpat.
+- [x] Confirm RAB Inter College and R.D. International School areas: Meerut.
