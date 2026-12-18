@@ -58,36 +58,40 @@ export function Internships() {
         </div>
 
         <Reveal className="mt-10">
-          <div className="glass gradient-border rounded-2xl p-6 sm:p-8">
-            <p className="text-sm font-semibold">Choose your domain</p>
+          <div className="bg-brand relative overflow-hidden rounded-3xl p-6 text-primary-foreground shadow-sm sm:p-10">
+            <div
+              aria-hidden="true"
+              className="absolute -right-16 -bottom-24 h-64 w-64 rounded-full border-[36px] border-primary-foreground/10"
+            />
+            <p className="relative text-base font-semibold">Choose your domain</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {DOMAINS.map((d) => (
                 <span
                   key={d}
-                  className="rounded-full border border-accent/40 bg-accent/10 px-4 py-1.5 text-sm text-foreground"
+                  className="rounded-full border border-primary-foreground/25 bg-primary-foreground/10 px-4 py-1.5 text-sm text-primary-foreground"
                 >
                   {d}
                 </span>
               ))}
             </div>
-            <div className="mt-7 flex flex-wrap items-center gap-3">
+            <div className="relative mt-7 flex flex-wrap items-center gap-3">
               <a
                 href={whatsappUrl(
                   "Hello Mac ERP Technologies, I would like to apply for the student internship program.",
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-brand inline-flex h-11 items-center rounded-full px-6 text-sm"
+                className="inline-flex h-11 items-center rounded-full bg-card px-6 text-sm font-semibold text-primary shadow-sm transition-transform hover:-translate-y-0.5"
               >
                 Apply on WhatsApp
               </a>
               <a
                 href="#demo"
-                className="inline-flex h-11 items-center rounded-full border px-6 text-sm font-medium transition-colors hover:border-accent hover:text-accent"
+                className="inline-flex h-11 items-center rounded-full border border-primary-foreground/40 px-6 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary-foreground/10"
               >
                 Request a call back
               </a>
-              <span className="text-sm text-muted-foreground">
+              <span className="text-sm text-primary-foreground/75">
                 or email {SITE.email}
               </span>
             </div>

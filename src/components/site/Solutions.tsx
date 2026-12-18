@@ -11,7 +11,7 @@ export function Solutions() {
   const shown = SOLUTIONS.filter((s) => active === "all" || s.category === active);
 
   return (
-    <section id="solutions" className="py-20 sm:py-28">
+    <section id="solutions" className="py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Solutions"
@@ -19,7 +19,7 @@ export function Solutions() {
           text="ERP, messaging, AI and connected hardware — built to work together."
         />
         <div
-          className="mt-10 flex flex-wrap justify-center gap-2"
+          className="mx-auto mt-10 flex w-fit max-w-full flex-wrap justify-center gap-1.5 rounded-2xl border bg-surface/80 p-2"
           role="tablist"
           aria-label="Filter solutions"
         >
@@ -38,10 +38,10 @@ export function Solutions() {
                 })
               }
               className={cn(
-                "rounded-full border px-5 py-2 text-sm transition-colors",
+                "rounded-xl border border-transparent px-4 py-2.5 text-sm transition-all",
                 c.id === active
-                  ? "bg-brand border-transparent font-semibold text-primary-foreground"
-                  : "text-muted-foreground hover:border-accent/60 hover:text-foreground",
+                  ? "bg-brand font-semibold text-primary-foreground shadow-sm"
+                  : "text-muted-foreground hover:bg-card hover:text-foreground",
               )}
             >
               {c.label}
@@ -51,16 +51,18 @@ export function Solutions() {
         <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {shown.map((s, i) => (
             <Reveal key={s.title} delay={(i % 4) * 70}>
-              <article className="glass gradient-border lift flex h-full flex-col rounded-2xl p-6">
-                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent/15 text-accent">
+              <article className="glass gradient-border lift flex h-full flex-col rounded-3xl p-6">
+                <span className="bg-brand flex h-12 w-12 items-center justify-center rounded-2xl text-primary-foreground shadow-sm">
                   <s.icon className="h-6 w-6" />
                 </span>
-                <h3 className="mt-5 text-base leading-snug font-semibold">{s.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground">{s.description}</p>
-                <ul className="mt-4 space-y-2 text-sm">
+                <h3 className="mt-5 text-lg leading-snug font-semibold">{s.title}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">{s.description}</p>
+                <ul className="mt-5 space-y-2.5 text-sm">
                   {s.features.map((f) => (
-                    <li key={f} className="flex gap-2">
-                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <li key={f} className="flex gap-2.5">
+                      <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                        <Check className="h-3 w-3" />
+                      </span>
                       <span>{f}</span>
                     </li>
                   ))}

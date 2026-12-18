@@ -116,11 +116,11 @@
   --sidebar-ring: oklch(0.6 0.14 236);
 
   --gradient-brand: linear-gradient(135deg, var(--primary), var(--accent));
-  --glass-bg: color-mix(in oklab, var(--card) 72%, transparent);
-  --glass-border: oklch(0.36 0.13 272 / 12%);
-  --grid-line: oklch(0.36 0.13 272 / 5%);
-  --shadow-glow: 0 0 32px -10px color-mix(in oklab, var(--accent) 60%, transparent);
-  --shadow-card: 0 20px 44px -26px oklch(0.36 0.13 272 / 38%);
+  --glass-bg: color-mix(in oklab, var(--card) 84%, transparent);
+  --glass-border: oklch(0.36 0.13 272 / 10%);
+  --grid-line: oklch(0.36 0.13 272 / 4%);
+  --shadow-glow: 0 12px 28px -14px color-mix(in oklab, var(--accent) 70%, transparent);
+  --shadow-card: 0 18px 42px -30px oklch(0.36 0.13 272 / 32%);
 }
 
 @layer base {
@@ -195,12 +195,12 @@
 @utility lift {
   transition:
     transform 0.3s ease,
+    border-color 0.3s ease,
     box-shadow 0.3s ease;
   &:hover {
-    transform: translateY(-6px);
-    box-shadow:
-      var(--shadow-card),
-      var(--shadow-glow);
+    transform: translateY(-4px);
+    border-color: color-mix(in oklab, var(--accent) 38%, transparent);
+    box-shadow: var(--shadow-card);
   }
 }
 
@@ -249,8 +249,8 @@
 
 @utility grid-backdrop {
   background-image:
-    radial-gradient(60rem 30rem at 85% -10%, color-mix(in oklab, var(--accent) 22%, transparent), transparent 70%),
-    radial-gradient(40rem 26rem at 0% 10%, color-mix(in oklab, var(--primary) 16%, transparent), transparent 70%),
+    radial-gradient(60rem 30rem at 85% -10%, color-mix(in oklab, var(--accent) 30%, transparent), transparent 70%),
+    radial-gradient(40rem 26rem at 0% 10%, color-mix(in oklab, var(--primary) 22%, transparent), transparent 70%),
     linear-gradient(var(--grid-line) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size:

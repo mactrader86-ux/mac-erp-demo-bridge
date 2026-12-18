@@ -50,7 +50,7 @@ export function SchoolClients() {
   }
 
   return (
-    <section id="school-clients" className="border-y bg-muted/30 py-16 sm:py-20">
+    <section id="school-clients" className="bg-background py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Our School Clients"
@@ -79,7 +79,7 @@ export function SchoolClients() {
                   aria-roledescription="slide"
                   aria-label={`${index + 1} of ${SCHOOL_CLIENTS.length}: ${client.name}`}
                 >
-                  <div className="flex h-full flex-col items-center rounded-2xl border bg-card px-4 py-6 text-center">
+                  <div className="glass flex h-full flex-col items-center rounded-2xl px-4 py-6 text-center transition-colors hover:border-accent/40">
                     <div className="flex h-28 w-full items-center justify-center">
                       <img
                         src={client.logo}

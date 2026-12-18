@@ -53,7 +53,7 @@ function NavLinks({ onClick }: { onClick?: () => void }) {
 export function Navbar() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="glass fixed inset-x-0 top-0 z-50 border-x-0 border-t-0">
+    <header className="fixed inset-x-0 top-0 z-50 border-b bg-background/85 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link to="/" hash="home" className="flex shrink-0 items-center">
           <span className="shrink-0">

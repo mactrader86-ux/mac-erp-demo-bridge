@@ -1,5 +1,8 @@
 # Roadmap
 
+- [x] Bold, colourful visual polish while retaining the logo colours and Poppins font.
+- [x] Turn client testimonials into an accessible sliding carousel.
+
 - [x] Chat assistant on the site (one conversation, starts fresh each visit)
 - [x] Internship program for students — section + service card + filter + form option
 - [x] Confirm client areas: Dadhichi — Meerut; JP — Meerut; KGPS — Hapur; LAM — Meerut; Modern Public School — Meerut; Mont High — Meerut.

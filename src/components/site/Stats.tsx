@@ -41,7 +41,7 @@ function Counter({ stat }: { stat: Stat }) {
   }, [stat.target]);
 
   return (
-    <span ref={ref} className="text-gradient font-display text-4xl font-extrabold sm:text-5xl">
+    <span ref={ref} className="font-display text-4xl font-bold text-primary-foreground sm:text-5xl">
       {value.toFixed(stat.decimals)}
       {stat.suffix}
     </span>
@@ -50,23 +50,35 @@ function Counter({ stat }: { stat: Stat }) {
 
 export function Stats() {
   return (
-    <section id="why-us" className="bg-surface py-16">
+    <section id="why-us" className="bg-surface py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <Reveal>
-          <h2 className="text-center text-xl font-bold sm:text-2xl">Why institutions choose us</h2>
+          <div className="bg-brand relative overflow-hidden rounded-[2rem] px-6 py-10 shadow-sm sm:px-10 sm:py-12">
+            <div
+              aria-hidden="true"
+              className="absolute -top-24 -right-16 h-64 w-64 rounded-full border-[40px] border-primary-foreground/10"
+            />
+            <div className="relative">
+              <h2 className="text-center text-2xl font-bold text-primary-foreground sm:text-3xl">
+                Why institutions choose us
+              </h2>
+              <dl className="mt-9 grid grid-cols-2 gap-4 lg:grid-cols-4">
+                {STATS.map((s, i) => (
+                  <Reveal key={s.label} delay={i * 80}>
+                    <div className="h-full rounded-2xl border border-primary-foreground/15 bg-primary-foreground/10 p-5 text-center sm:p-6">
+                      <dd>
+                        <Counter stat={s} />
+                      </dd>
+                      <dt className="mt-3 text-xs leading-5 text-primary-foreground/75 sm:text-sm">
+                        {s.label}
+                      </dt>
+                    </div>
+                  </Reveal>
+                ))}
+              </dl>
+            </div>
+          </div>
         </Reveal>
-        <dl className="mt-10 grid grid-cols-2 gap-6 lg:grid-cols-4">
-          {STATS.map((s, i) => (
-            <Reveal key={s.label} delay={i * 80}>
-              <div className="glass h-full rounded-2xl p-6 text-center">
-                <dd>
-                  <Counter stat={s} />
-                </dd>
-                <dt className="mt-3 text-sm text-muted-foreground">{s.label}</dt>
-              </div>
-            </Reveal>
-          ))}
-        </dl>
       </div>
     </section>
   );

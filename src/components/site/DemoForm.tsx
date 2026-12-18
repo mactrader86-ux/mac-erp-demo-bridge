@@ -75,7 +75,7 @@ export function DemoForm() {
     errors[key] ? <p className="mt-1 text-xs text-destructive">{errors[key]}</p> : null;
 
   return (
-    <section id="demo" className="grid-backdrop py-20 sm:py-28">
+    <section id="demo" className="grid-backdrop py-24 sm:py-32">
       <div className="mx-auto max-w-3xl px-4 sm:px-6">
         <SectionHeading
           eyebrow="Request Demo"
@@ -109,7 +109,7 @@ export function DemoForm() {
               </div>
             </div>
           ) : (
-            <form onSubmit={onSubmit} noValidate className="glass rounded-3xl p-6 sm:p-8">
+            <form onSubmit={onSubmit} noValidate className="glass gradient-border rounded-[2rem] p-6 sm:p-10">
               <div className="grid gap-5 sm:grid-cols-2">
                 <label className="block text-sm font-medium">
                   Full Name
