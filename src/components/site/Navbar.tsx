@@ -23,7 +23,7 @@ export function Logo({ className = "h-11", lazy = false }: { className?: string;
 }
 
 const linkClass =
-  "rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:text-foreground";
+  "rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:bg-primary focus-visible:text-primary-foreground";
 
 function NavLinks({ onClick }: { onClick?: () => void }) {
   return (

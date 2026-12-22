@@ -79,7 +79,7 @@ export function SchoolClients() {
                   aria-roledescription="slide"
                   aria-label={`${index + 1} of ${SCHOOL_CLIENTS.length}: ${client.name}`}
                 >
-                  <div className="glass flex h-full flex-col items-center rounded-2xl px-4 py-6 text-center transition-colors hover:border-accent/40">
+                  <div className="glass hover-card flex h-full flex-col items-center rounded-2xl px-4 py-6 text-center">
                     <div className="flex h-28 w-full items-center justify-center">
                       <img
                         src={client.logo}

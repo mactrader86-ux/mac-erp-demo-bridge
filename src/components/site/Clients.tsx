@@ -79,7 +79,7 @@ export function Clients() {
                   aria-roledescription="slide"
                   aria-label={`${index + 1} of ${TESTIMONIALS.length}: ${t.name}`}
                 >
-                  <figure className="glass gradient-border relative h-full overflow-hidden rounded-[2rem] p-6 sm:p-10">
+                  <figure className="glass hover-card gradient-border relative h-full overflow-hidden rounded-[2rem] p-6 sm:p-10">
                     <div
                       aria-hidden="true"
                       className="absolute -top-20 -right-20 h-56 w-56 rounded-full bg-accent/10 blur-3xl"

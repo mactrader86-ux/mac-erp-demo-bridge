@@ -41,7 +41,7 @@ export function Solutions() {
                 "rounded-xl border border-transparent px-4 py-2.5 text-sm transition-all",
                 c.id === active
                   ? "bg-brand font-semibold text-primary-foreground shadow-sm"
-                  : "text-muted-foreground hover:bg-card hover:text-foreground",
+                  : "text-muted-foreground hover:bg-primary hover:text-primary-foreground focus-visible:bg-primary focus-visible:text-primary-foreground",
               )}
             >
               {c.label}
