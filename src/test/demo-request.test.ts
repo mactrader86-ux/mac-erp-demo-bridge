@@ -13,8 +13,9 @@ const valid = {
 };
 
 describe("demo request", () => {
-  it("offers all 11 solutions, including web, marketing and internships", () => {
-    expect(SERVICE_NAMES).toHaveLength(11);
+  it("offers all 12 solutions, including geolocation attendance", () => {
+    expect(SERVICE_NAMES).toHaveLength(12);
+    expect(SERVICE_NAMES).toContain("Attendance with Geolocation");
     expect(SERVICE_NAMES).toContain("Website Development & Design");
     expect(SERVICE_NAMES).toContain("Digital Marketing");
     expect(SERVICE_NAMES).toContain("Internship Program for Students");

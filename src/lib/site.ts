@@ -193,6 +193,18 @@ export const SOLUTIONS: Solution[] = [
     ],
   },
   {
+    title: "Attendance with Geolocation",
+    short: "Geolocation Attendance",
+    category: "custom",
+    icon: MapPin,
+    description: "Location-based attendance to record where students and staff check in and out.",
+    features: [
+      "GPS location with attendance entries",
+      "Location-based check-in & check-out",
+      "Attendance records & reports",
+    ],
+  },
+  {
     title: "RFID Card Attendance System",
     short: "RFID Attendance",
     category: "iot",
